@@ -1,5 +1,5 @@
 # Advanced-Reverse-IP
-[    ](https://prnt.sc/rh4vp--xwl4B)
+[[    ](https://prnt.sc/rh4vp--xwl4B)](https://prnt.sc/rh4vp--xwl4B)
 Advanced Reverse IP
 - The "Single site" tab accepts a single website address, domain, or public IPv4 address.
 - The "Bulk list" tab accepts a list of websites, either from a TXT file or via copy-paste; enter each website on a new line. If multiple websites resolve to the same IP address, the program will check that IP only once during the execution.
